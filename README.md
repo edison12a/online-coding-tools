@@ -37,6 +37,9 @@ https://pythonanywhere.com/ - Host, run, and code Python in the cloud: PythonAny
 **APIs**<br>
 https://www.hurl.it/ - Make HTTP Requests · About. Destination. Follow redirects: Off On. GET, POST, PUT, PATCH, HEAD, OPTIONS, DELETE. Authentication .
 
+**JSON data (language-independent)**<br>
+https://bestjson.com/ - Free browser-local JSON formatter, validator and syntax-repair preview; no account or installation.
+
 
 
 # Testing:
